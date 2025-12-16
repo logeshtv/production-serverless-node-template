@@ -20,7 +20,7 @@
     "package:lambda": "npm run build && node scripts/package-lambda.mjs"
   },
   "dependencies": {
-    "@fastify/aws-lambda": "^5.1.0",
+    "@fastify/aws-lambda": "^6.1.1",
     "@fastify/swagger": "^9.4.2",
     "@fastify/swagger-ui": "^5.2.1",
     "dotenv": "^16.4.7",
